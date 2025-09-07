@@ -1,4 +1,4 @@
-# Hi, I'm Uriel! :D
+# Hi, I'm Uriel! 👋
 
 [![GitHub Badge](https://img.shields.io/badge/-GitHub-000?style=flat-square&logo=GitHub&logoColor=white&link=https://github.com/uricampos)](https://github.com/uricampos)
 [![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=LinkedIn&logoColor=white&link=https://www.linkedin.com/in/uricampos/)](https://www.linkedin.com/in/uricampos/)
