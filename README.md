@@ -6,7 +6,7 @@
 ---
 
 ### About me
-- I'm a **backend and frontend** developer at [@pixelbreeders](https://pixelbreeders.com/)
+- I'm a **backend and frontend** developer
 - I'm an undergraduate in **Information Systems at UNESP**
 - I love building systems that make a difference and learning new technologies along the way 🚀
 
@@ -37,8 +37,7 @@ Here are some projects I’m proud of:
 
 ### Contact
 Feel free to reach out! I appreciate connecting with fellow developers and tech enthusiasts 💬
-
-- [GitHub](https://github.com/uricampos)  
+ 
 - [LinkedIn](https://www.linkedin.com/in/uricampos/)
 
 <!--
